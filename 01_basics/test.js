@@ -1,0 +1,1 @@
+console.log("welcome Atish in javascript language")
